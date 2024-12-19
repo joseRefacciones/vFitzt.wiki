@@ -28,7 +28,7 @@ Si modificas en bulk con excel, haz que cada campo de armadora o marca esté aco
 
 ## Recursos
 
-### # Link al archivo JSON: [Proporcionar enlace aquí]
+### [Link al archivo JSON](https://github.com/joseRefacciones/vFitzt/blob/9e65b029872a3ad9301d792017daf2c3862cb623/makes.json)
 
 ### Formato JSON de ejemplo:
 ```
